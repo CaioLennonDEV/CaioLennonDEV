@@ -1,17 +1,18 @@
 # Olá, eu sou Caio Lennon 👋
 
-Sou estudante de **Sistemas de Informação**, apaixonado por tecnologia e desenvolvimento. Tenho experiência em **Python**, **HTML** e **CSS**, e atualmente estou explorando o mundo de **Inteligência Artificial**
+Sou desenvolvedor e estudante de **Sistemas de Informação**, apaixonado por tecnologia, **Inteligência Artificial**, **Automação** e desenvolvimento de soluções full-stack e mobile.
 
 ---
 
-## 🌟 Minhas Habilidades
+## 🚀 Tecnologias & Ferramentas
 
 <div align="center">
-  <img src="https://profilinator.rishav.dev/skills-assets/css3-original-wordmark.svg" alt="CSS3" height="50" />
-  <img src="https://profilinator.rishav.dev/skills-assets/html5-original-wordmark.svg" alt="HTML5" height="50" />
-  <img src="https://profilinator.rishav.dev/skills-assets/python-original.svg" alt="Python" height="50" />
-  <img src="https://profilinator.rishav.dev/skills-assets/mysql-original-wordmark.svg" alt="MySQL" height="50" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,dart,flutter,cs,html,css,mysql,nodejs,git,docker" alt="Tech Stack" />
 </div>
+
+- **Backend & Automação:** Python, Node.js, NestJS, C#, APIs REST, SQL / MySQL
+- **Frontend & Mobile:** TypeScript, JavaScript, React, Next.js, Flutter / Dart, HTML5 & CSS3
+- **IA & Visão Computacional:** Agentes de IA, LLMs, YOLO, Hiperautomação
 
 ---
 
@@ -25,4 +26,7 @@ Sou estudante de **Sistemas de Informação**, apaixonado por tecnologia e desen
 
 ## 📈 Estatísticas do GitHub
 
-<img src="https://github-readme-stats.vercel.app/api?username=FakeDoVander&show_icons=true&count_private=true&hide_border=true" alt="GitHub Stats">
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=CaioLennonDEV&show_icons=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioLennonDEV&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" />
+</div>
