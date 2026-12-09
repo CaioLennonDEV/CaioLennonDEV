@@ -4,22 +4,22 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full-Stack+%26+Mobile;Intelig%C3%AAncia+Artificial+%26+Automa%C3%A7%C3%A3o;Python+%E2%80%A2+TypeScript+%E2%80%A2+Flutter;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full-Stack;Intelig%C3%AAncia+Artificial+%26+Automa%C3%A7%C3%A3o;Python+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js;Estudante+de+Sistemas+de+Informa%C3%A7%C3%A3o" alt="Typing SVG" />
   </a>
 </div>
 
-Sou desenvolvedor e estudante de **Sistemas de Informação**, apaixonado por tecnologia, **Inteligência Artificial**, **Automação** e desenvolvimento de soluções full-stack e mobile.
+Sou desenvolvedor e estudante de **Sistemas de Informação**, apaixonado por tecnologia, **Inteligência Artificial**, **Automação** e desenvolvimento de soluções full-stack.
 
 ---
 
 ## 🚀 Tecnologias & Ferramentas
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,dart,flutter,cs,html,css,mysql,nodejs,git,docker" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,html,css,mysql,nodejs,git,docker" alt="Tech Stack" />
 </div>
 
-- **Backend & Automação:** Python, Node.js, NestJS, C#, APIs REST, SQL / MySQL
-- **Frontend & Mobile:** TypeScript, JavaScript, React, Next.js, Flutter / Dart, HTML5 & CSS3
+- **Backend & Automação:** Python, Node.js, NestJS, APIs REST, SQL / MySQL
+- **Frontend:** TypeScript, JavaScript, React, Next.js, HTML5 & CSS3
 - **IA & Visão Computacional:** Agentes de IA, LLMs, YOLO, Hiperautomação
 
 ---
